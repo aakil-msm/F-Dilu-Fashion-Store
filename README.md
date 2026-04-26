@@ -4,18 +4,7 @@
 
 A complete, production-ready Flutter e-commerce fashion app — **F-Dilu Fashion Store** — built with clean architecture, responsive layouts, and a polished UI.
 
----
-
-## 📱 Screenshots Overview
-
-| Splash | Login | Home | Products |
-|--------|-------|------|----------|
-| Animated brand splash | Tab-based login/register | Banner + categories + grid | Grid & list view with sort |
-
-| Product Detail | Cart | Checkout | Profile |
-|----------------|------|----------|---------|
-| Image, size, color picker | Swipe-to-delete items | 3-step wizard | Stats, settings, menu |
-
+ 
 ---
 
 ## ✅ Screens Implemented
